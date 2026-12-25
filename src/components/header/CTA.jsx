@@ -1,5 +1,5 @@
 import React from 'react'
-import Resume from '../../assets/Harsh Tamakuwala Resume 2023.pdf'
+import Resume from '../../assets/Harsh Tamakuwala Resume.pdf'
 const CTA = () => {
   return (
     <div className='cta'>

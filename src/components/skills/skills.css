@@ -25,6 +25,17 @@
     flex-wrap: wrap;
     gap: 1.8rem;
   }
+  .skills .container .row li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    text-align: center;
+  }
+  .skills .container .row svg {
+    font-size: 2.6rem;
+    color: var(--color-bg-variant);
+  }
   .skills .container .bar {
     margin-bottom: 15px;
     padding: 10px;

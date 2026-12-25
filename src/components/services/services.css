@@ -53,6 +53,7 @@
 .service__list-icon{
     color:var(--color-primary);
     margin-top: 2px;
+    flex-shrink: 0;
 }
 .service__list p{
     font-size: 0.9rem;

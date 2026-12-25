@@ -31,6 +31,104 @@
     gap:1rem;
     margin-bottom: 1rem;
 }
+.portfolio__container-main{
+    grid-template-columns: 1fr 1fr;
+}
+.portfolio__container-main .portfolio__item{
+    display:flex;
+    flex-direction:column;
+}
+.portfolio__container-main .portfolio__item h3{
+    margin:1.2rem 0 0.6rem;
+}
+.portfolio__item p{
+    font-size:0.95rem;
+}
+.portfolio__item-tag{
+    font-size:0.75rem;
+    font-weight:400;
+    color:var(--color-bg-variant);
+    border:1px solid var(--color-primary);
+    border-radius:1rem;
+    padding:0.15rem 0.7rem;
+    margin-left:0.4rem;
+    white-space:nowrap;
+}
+.portfolio__item-points{
+    margin:1rem 0;
+    padding-left:1.1rem;
+    font-size:0.9rem;
+}
+.portfolio__item-points li{
+    list-style:disc;
+    margin-bottom:0.4rem;
+}
+.portfolio__item-points li::marker{
+    color:var(--color-primary);
+}
+.portfolio__item-stack{
+    display:flex;
+    flex-wrap:wrap;
+    gap:0.5rem;
+    margin-bottom:1.5rem;
+}
+.portfolio__item-stack li{
+    font-size:0.75rem;
+    background:var(--color-primary-variant);
+    border-radius:0.4rem;
+    padding:0.15rem 0.6rem;
+}
+.portfolio__container-main .portfolio__item-cta{
+    margin-top:auto;
+}
+.container.portfolio__group{
+    margin-top:5rem;
+}
+.portfolio__group > h3{
+    font-size:1.5rem;
+    color:var(--color-primary);
+}
+.portfolio__group > p,
+.portfolio__group > h3{
+    text-align:center;
+    margin-bottom:1rem;
+}
+.portfolio__group > p a{
+    color:var(--color-bg-variant);
+    text-decoration:underline;
+}
+.portfolio__group > .btn{
+    display:block;
+    margin:2.5rem auto 0;
+}
+.portfolio__site{
+    color:var(--color-white);
+}
+.portfolio__site h4{
+    margin-top:1rem;
+}
+.portfolio__repos{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:2.5rem;
+    margin-top:2rem;
+}
+.portfolio__repos h4{
+    padding-bottom:0.5rem;
+    margin-bottom:1rem;
+    border-bottom:1px solid var(--color-primary);
+}
+.portfolio__repos li{
+    margin-bottom:0.7rem;
+}
+.portfolio__repos a{
+    display:block;
+    color:var(--color-bg-variant);
+    overflow-wrap:anywhere;
+}
+.portfolio__repos a:hover{
+    color:var(--color-white);
+}
 /*============= Media Queries (medium devices) ==============*/
 @media screen and (max-width:1024px){
     .portfolio__container{
@@ -45,6 +143,9 @@
     .portfolio__container{
         grid-template-columns: 1fr;
         gap:1rem;
+    }
+    .portfolio__repos{
+        grid-template-columns:1fr;
     }
 
  }

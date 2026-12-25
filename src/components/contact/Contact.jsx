@@ -28,8 +28,8 @@ const Contact = () => {
           <article className="contact__option">
             <MdOutlineEmail className='contact__option-icon'/>
             <h4>Email</h4>
-            <h5>Harsh_2003@hotmail.com</h5>
-            <a href='mailto:Harsh_2003@hotmail.com'>Send a Message</a>
+            <h5>harshtamakuwala03@gmail.com</h5>
+            <a href='mailto:harshtamakuwala03@gmail.com'>Send a Message</a>
           </article>
 
           <article className="contact__option">
@@ -44,7 +44,7 @@ const Contact = () => {
             <HiOutlineLink className='contact__option-icon'/>
             <h4>LinkedIn</h4>
             <h5>Harsh Tamakuwala</h5>
-            <a href='https://www.linkedin.com/in/harsh-tamakuwala-1392ba251/'>Connect With Me</a>
+            <a href='https://www.linkedin.com/in/harshtamakuwala/'>Connect With Me</a>
           </article>
 
         </div>

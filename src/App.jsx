@@ -16,7 +16,7 @@ const app = () => {
       <Nav />
       <About />
       <Skills/>
-      {/*<Experience />*/}
+      <Experience />
       <Services />
       <Portfolio />  
       <Contact />

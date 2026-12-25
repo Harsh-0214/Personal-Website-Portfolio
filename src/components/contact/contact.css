@@ -31,6 +31,11 @@
     margin-bottom:0.5rem;
 }
 
+.contact__option h5{
+    font-size:0.85rem;
+    overflow-wrap:anywhere;
+}
+
 .contact__option a{
     margin-top:0.7rem;
     display:inline-block;
